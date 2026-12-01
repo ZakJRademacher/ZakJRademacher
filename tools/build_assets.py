@@ -70,17 +70,17 @@ body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;
 
 def banner_html(t: dict) -> str:
     rows = [
-        ("orders", "99,441"),
-        ("item lines", "112,650"),
-        ("late deliveries", "6,534"),
-        ("on-time rate", "93.2%"),
+        ("synthetic payouts", "9,895"),
+        ("wrong auto matches", "0"),
+        ("injected faults missed", "0 / 1,772"),
+        ("duplicate deposits caught", "252 / 252"),
     ]
     row_html = "".join(
         f'<div class="row"><span>{k}</span><span class="dots"></span><b>{v}</b></div>'
         for k, v in rows
     )
     stack = " <i>/</i> ".join(
-        ["Python", "SQL", "DuckDB", "FastAPI", "JavaScript", "Power BI", "Tableau"]
+        ["Python", "FastAPI", "DuckDB", "JavaScript", "Three.js", "Cloudflare Workers"]
     )
     return f"""<!doctype html><html><head>{FONTS}<style>{BASE_CSS}
 .b{{width:1280px;height:320px;border-radius:18px;background:{t['bg']};
@@ -114,16 +114,16 @@ p{{font-size:23px;color:{t['muted']};letter-spacing:-.01em}}
 </style></head><body>
 <div class="b"><div class="grid"></div><div class="glow"></div>
  <div class="l">
-  <div class="eyebrow mono">PYTHON DEVELOPER · DATA ANALYST</div>
+  <div class="eyebrow mono">SOFTWARE DEVELOPER</div>
   <h1>Zak Rademacher</h1>
-  <p>I build data tools and reports that check their own work.</p>
+  <p>I build data tools and web apps that check their own work.</p>
   <div class="stack mono">{stack}</div>
  </div>
  <div class="term mono">
-  <div class="bar"><s></s><s></s><s></s><span>commerce-delivery-review</span></div>
-  <div class="cmd">$ <b>python src/verify_snapshot.py</b></div>
+  <div class="bar"><s></s><s></s><s></s><span>data-workbench</span></div>
+  <div class="cmd"># <b>known-truth evaluation</b></div>
   {row_html}
-  <div class="ok">✓ totals reconcile to source</div>
+  <div class="ok">✓ zero wrong automatic matches</div>
  </div>
 </div></body></html>"""
 
