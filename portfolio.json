@@ -34,7 +34,7 @@
       "category": "web",
       "section": "software",
       "live": "https://zakjrademacher.github.io/magnificent-seven-dashboard/",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "featured": {"order": 2, "label": "Magnificent Seven Dashboard, live ↗", "url": "{live}"},
       "pitch": "A risk and return dashboard comparing the Magnificent Seven with an S&P 500 ETF. The scheduled refresh validates prices against the trading calendar and keeps the last good data when checks block publication. The public status page shows what happened on each run.",
       "proof": "A daily watchdog raises an issue if the data falls two trading days behind. A parity test checks that Python and browser metrics agree to within 1e-9.",
@@ -86,90 +86,6 @@
         [
           {"label": "Live ↗", "url": "{live}", "bold": true},
           {"label": "Code", "url": "{repo_url}"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
-    },
-    {
-      "repo": "commerce-delivery-review",
-      "title": "Commerce Delivery Review",
-      "category": "web",
-      "section": "analysis",
-      "live": "https://zakjrademacher.github.io/commerce-delivery-review/report/",
-      "version": "1.0.0",
-      "featured": null,
-      "pitch": "Two states held **50.7%** of 6,534 late deliveries, so that's where operations should look first.",
-      "proof": null,
-      "tags": ["Power BI", "DAX", "Python", "SQLite"],
-      "card": {"shot": "commerce", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/commerce-delivery-review"},
-      "links": [
-        [
-          {"label": "Live ↗", "url": "{live}", "bold": true},
-          {"label": "Code", "url": "{repo_url}"},
-          {"label": "SQL", "url": "{repo_url}/blob/main/docs/SQL_INVESTIGATION.md"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
-    },
-    {
-      "repo": "monthly-sales-review",
-      "title": "Monthly Sales Review",
-      "category": "web",
-      "section": "analysis",
-      "live": "https://zakjrademacher.github.io/monthly-sales-review/report/",
-      "version": "1.0.0",
-      "featured": null,
-      "pitch": "Sales fell **12.6%** while orders rose **33.5%**. The review traces the gap by region and category.",
-      "proof": null,
-      "tags": ["Tableau", "Python", "SQLite"],
-      "card": {"shot": "monthly", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/monthly-sales-review"},
-      "links": [
-        [
-          {"label": "Live ↗", "url": "{live}", "bold": true},
-          {"label": "Code", "url": "{repo_url}"},
-          {"label": "SQL", "url": "{repo_url}/blob/main/sql/review_drivers.sql"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
-    },
-    {
-      "repo": "hotel-booking-cancellation-analysis",
-      "title": "Hotel Booking Cancellations",
-      "category": "web",
-      "section": "analysis",
-      "live": "https://zakjrademacher.github.io/hotel-booking-cancellation-analysis/report/",
-      "version": "1.0.0",
-      "featured": null,
-      "pitch": "Group bookings cancelled at **74.7%** (City Hotel, 2016), with a memo on where to test better confirmation.",
-      "proof": null,
-      "tags": ["Tableau", "Python", "SQLite"],
-      "card": {"shot": "hotel", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/hotel-booking-cancellation-analysis"},
-      "links": [
-        [
-          {"label": "Live ↗", "url": "{live}", "bold": true},
-          {"label": "Code", "url": "{repo_url}"},
-          {"label": "Memo", "url": "{repo_url}/blob/main/docs/DECISION_MEMO.md"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
-    },
-    {
-      "repo": "marketing-campaign-performance",
-      "title": "Marketing Campaign Performance",
-      "category": "web",
-      "section": "analysis",
-      "live": "https://zakjrademacher.github.io/marketing-campaign-performance/report/",
-      "version": "1.0.0",
-      "featured": null,
-      "pitch": "Prior successes subscribed at **48.1%** vs 7.8%, with a proposed follow-up experiment to test it.",
-      "proof": null,
-      "tags": ["Power BI", "DAX", "Python", "SQLite"],
-      "card": {"shot": "marketing", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/marketing-campaign-performance"},
-      "links": [
-        [
-          {"label": "Live ↗", "url": "{live}", "bold": true},
-          {"label": "Code", "url": "{repo_url}"},
-          {"label": "Experiment", "url": "{repo_url}/blob/main/docs/EXPERIMENT_PROPOSAL.md"}
         ]
       ],
       "checks": ["release", "links", "site"]

@@ -22,8 +22,8 @@ The top level has `about`, `owner` (the GitHub user) and `projects`. Each projec
 | --- | --- |
 | `repo` | Repository name. It must be a public repo of `owner`. |
 | `title` | Card heading and image alt text. |
-| `category` | `software` (installed app) or `web` (hosted site or report). |
-| `section` | README grouping: `software` or `analysis`. Cards appear in list order. |
+| `category` | `software` (installed app) or `web` (hosted site). |
+| `section` | README grouping: `software`. Cards appear in list order. |
 | `live` | Public https URL of the site, or `null` when there is none. |
 | `version` | Current version, such as `1.0.1`. It must equal the repo's latest GitHub Release. |
 | `featured` | `null`, or `{order, label, url}` for the Featured line (orders run 1, 2, 3, ...). |

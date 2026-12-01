@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Zak Rademacher, Python developer and data analyst. I build data tools and reports that check their own work." width="100%">
+  <img src="assets/banner-light.png" alt="Zak Rademacher, software developer. I build data tools and web apps that check their own work." width="100%">
 </picture>
 
 <br>
 
-I build data tools and reports for recurring work. I check whether joins preserve the totals, keep figures traceable to source records, and show what needs a closer look.
+I build data tools, live web apps and automated pipelines. I check whether joins preserve the totals, keep figures traceable to their source, and block a publish when the checks fail.
 
 My day job is running operations at a grocery store, where reconciling the numbers is part of every shift. I build for the people who do that work. I'm also completing a B.S. in Computer Science at Southern New Hampshire University.
 
@@ -13,7 +13,7 @@ My day job is running operations at a grocery store, where reconciling the numbe
 **Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/)
 <!-- portfolio:end featured -->
 
-**Open to** analyst and developer roles, and 15–20 hrs/week of remote contract work via [Upwork](https://www.upwork.com/freelancers/~0155455f2cab08db17).
+**Open to** software engineering and developer roles.
 
 <br>
 
@@ -61,53 +61,12 @@ My day job is running operations at a grocery store, where reconciling the numbe
 </table>
 <!-- portfolio:end software -->
 
-## Analysis & reporting
-
-Each report is backed by a Python + SQLite pipeline with tests on every push. Native Power BI and Tableau files download from each repo.
-
-<!-- portfolio:begin analysis -->
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/commerce-delivery-review/report/"><img src="assets/card-commerce-1.0.0.webp" width="100%" alt="Commerce Delivery Review screenshot"></a>
-<h3><a href="https://zakjrademacher.github.io/commerce-delivery-review/report/">Commerce Delivery Review</a></h3>
-<p>Two states held <b>50.7%</b> of 6,534 late deliveries, so that's where operations should look first.</p>
-<p><sub><code>Power BI</code> <code>DAX</code> <code>Python</code> <code>SQLite</code></sub></p>
-<p><a href="https://zakjrademacher.github.io/commerce-delivery-review/report/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/commerce-delivery-review">Code</a> · <a href="https://github.com/ZakJRademacher/commerce-delivery-review/blob/main/docs/SQL_INVESTIGATION.md">SQL</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/monthly-sales-review/report/"><img src="assets/card-monthly-1.0.0.webp" width="100%" alt="Monthly Sales Review screenshot"></a>
-<h3><a href="https://zakjrademacher.github.io/monthly-sales-review/report/">Monthly Sales Review</a></h3>
-<p>Sales fell <b>12.6%</b> while orders rose <b>33.5%</b>. The review traces the gap by region and category.</p>
-<p><sub><code>Tableau</code> <code>Python</code> <code>SQLite</code></sub></p>
-<p><a href="https://zakjrademacher.github.io/monthly-sales-review/report/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/monthly-sales-review">Code</a> · <a href="https://github.com/ZakJRademacher/monthly-sales-review/blob/main/sql/review_drivers.sql">SQL</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/hotel-booking-cancellation-analysis/report/"><img src="assets/card-hotel-1.0.0.webp" width="100%" alt="Hotel Booking Cancellations screenshot"></a>
-<h3><a href="https://zakjrademacher.github.io/hotel-booking-cancellation-analysis/report/">Hotel Booking Cancellations</a></h3>
-<p>Group bookings cancelled at <b>74.7%</b> (City Hotel, 2016), with a memo on where to test better confirmation.</p>
-<p><sub><code>Tableau</code> <code>Python</code> <code>SQLite</code></sub></p>
-<p><a href="https://zakjrademacher.github.io/hotel-booking-cancellation-analysis/report/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/hotel-booking-cancellation-analysis">Code</a> · <a href="https://github.com/ZakJRademacher/hotel-booking-cancellation-analysis/blob/main/docs/DECISION_MEMO.md">Memo</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/marketing-campaign-performance/report/"><img src="assets/card-marketing-1.0.0.webp" width="100%" alt="Marketing Campaign Performance screenshot"></a>
-<h3><a href="https://zakjrademacher.github.io/marketing-campaign-performance/report/">Marketing Campaign Performance</a></h3>
-<p>Prior successes subscribed at <b>48.1%</b> vs 7.8%, with a proposed follow-up experiment to test it.</p>
-<p><sub><code>Power BI</code> <code>DAX</code> <code>Python</code> <code>SQLite</code></sub></p>
-<p><a href="https://zakjrademacher.github.io/marketing-campaign-performance/report/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/marketing-campaign-performance">Code</a> · <a href="https://github.com/ZakJRademacher/marketing-campaign-performance/blob/main/docs/EXPERIMENT_PROPOSAL.md">Experiment</a></p>
-</td>
-</tr>
-</table>
-<!-- portfolio:end analysis -->
-
 ## How I work
 
 **Check the data before trusting it.** Inputs are validated, joins are tested for double counting, and totals reconcile to the source.<br>
-**Make it repeatable.** The report repositories document their inputs, refresh steps, and validation checks.<br>
-**Say what the data can't show.** Each report states its limits next to its findings.
+**Make it repeatable.** Pipelines, tests and releases run on GitHub Actions, using checks shared across repositories in [Portfolio CI](https://github.com/ZakJRademacher/portfolio-ci).<br>
+**Say what it can't show.** Each project states its limits next to its results.
 
 <br>
 
-<p align="center"><sub><a href="https://www.upwork.com/freelancers/~0155455f2cab08db17">Hire me on Upwork</a> · <a href="https://github.com/ZakJRademacher?tab=repositories">All repositories</a></sub></p>
+<p align="center"><sub><a href="https://github.com/ZakJRademacher?tab=repositories">All repositories</a></sub></p>

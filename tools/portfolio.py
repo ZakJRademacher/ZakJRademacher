@@ -4,11 +4,10 @@ portfolio.json at the repo root is the single source for the project cards and
 the Featured line. This module has no third-party dependencies, so the README can
 be regenerated and checked without a browser.
 
-README.md carries three generated blocks, each wrapped in a pair of comments:
+README.md carries two generated blocks, each wrapped in a pair of comments:
 
     <!-- portfolio:begin featured --> ... <!-- portfolio:end featured -->
     <!-- portfolio:begin software -->  ... <!-- portfolio:end software -->
-    <!-- portfolio:begin analysis -->  ... <!-- portfolio:end analysis -->
 
 Everything outside those blocks is hand-written and is never touched, line
 endings included.
@@ -26,10 +25,10 @@ MANIFEST = ROOT / "portfolio.json"
 README = ROOT / "README.md"
 
 CATEGORIES = ("software", "web")
-SECTIONS = ("software", "analysis")
+SECTIONS = ("software",)
 CHECKS = ("release", "links", "site")
 ALWAYS_CHECKS = ("release", "links")  # apply to every project
-BLOCKS = ("featured", "software", "analysis")
+BLOCKS = ("featured", "software")
 PLACEHOLDERS = ("repo_url", "live", "version", "version_short")
 
 TOP_KEYS = {"about", "owner", "projects"}
@@ -270,7 +269,6 @@ def blocks(manifest: dict) -> dict[str, str]:
     return {
         "featured": featured_line(manifest),
         "software": table_html(manifest, "software"),
-        "analysis": table_html(manifest, "analysis"),
     }
 
 

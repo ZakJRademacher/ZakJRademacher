@@ -45,6 +45,29 @@ class RealManifest(unittest.TestCase):
         self.assertFalse({"team", "owner", "owners"} & {k for p in REAL["projects"] for k in p})
 
 
+class EngineeringOnly(unittest.TestCase):
+    """The profile shows engineering work; reports and client services live elsewhere."""
+
+    SERVICE_REPOS = ("commerce-delivery-review", "monthly-sales-review",
+                     "hotel-booking-cancellation-analysis", "marketing-campaign-performance")
+
+    def published_text(self):
+        banner = (portfolio.ROOT / "tools" / "build_assets.py").read_text(encoding="utf-8")
+        return {"README.md": README_TEXT, "portfolio.json": portfolio.MANIFEST.read_text(encoding="utf-8"),
+                "tools/build_assets.py": banner}
+
+    def test_no_freelance_marketplace_links(self):
+        for name, text in self.published_text().items():
+            with self.subTest(name):
+                self.assertNotIn("upwork", text.lower())
+
+    def test_no_service_repos(self):
+        for name, text in self.published_text().items():
+            for repo in self.SERVICE_REPOS:
+                with self.subTest(f"{name}: {repo}"):
+                    self.assertNotIn(repo, text)
+
+
 class LineEndings(unittest.TestCase):
     def test_lf_and_crlf_are_stable(self):
         lf = README_TEXT.replace("\r\n", "\n")
@@ -72,8 +95,8 @@ class Markers(unittest.TestCase):
         return portfolio.render_readme(text, REAL)
 
     def test_duplicate_begin_is_refused(self):
-        bad = README_TEXT.replace("<!-- portfolio:begin analysis -->",
-                                  "<!-- portfolio:begin analysis -->\nhand-written\n<!-- portfolio:begin analysis -->", 1)
+        bad = README_TEXT.replace("<!-- portfolio:begin software -->",
+                                  "<!-- portfolio:begin software -->\nhand-written\n<!-- portfolio:begin software -->", 1)
         with self.assertRaises(ValueError):
             self.render(bad)
 
@@ -93,8 +116,7 @@ class Markers(unittest.TestCase):
 
     def test_empty_block_is_filled(self):
         empty = "<!-- portfolio:begin featured -->\n<!-- portfolio:end featured -->\n"
-        text = (empty + "<!-- portfolio:begin software -->\nx\n<!-- portfolio:end software -->\n"
-                "<!-- portfolio:begin analysis -->\nx\n<!-- portfolio:end analysis -->\n")
+        text = empty + "<!-- portfolio:begin software -->\nx\n<!-- portfolio:end software -->\n"
         self.assertIn("**Featured:**", self.render(text))
 
 
