@@ -11,7 +11,7 @@
       "version": "3.0.0",
       "featured": {"order": 1, "label": "Download Data Workbench {version_short} for Windows", "url": "{repo_url}/releases/latest"},
       "pitch": "A Windows app, with its own window and installer, that cleans and joins CSV and Excel exports, sends questionable rows to a review queue, and records output hashes. Version 3.0 adds screens for reconciling Stripe payouts against QuickBooks deposits and Shopify or WooCommerce orders against their payments. A separate reference implementation checks counts, totals, and joins against four public datasets.",
-      "proof": "The 2.1 payout reconciliation preview made **zero incorrect automatic matches across 9,895 synthetic payouts**. Stripe and QuickBooks export layouts still need validation with files from those platforms.",
+      "proof": "The payout reconciliation made **zero incorrect automatic matches across 9,895 synthetic payouts**. QuickBooks exports are checked against Intuit's sample company; Stripe exports and a check against real bank records are still open.",
       "tags": ["Python", "FastAPI", "DuckDB"],
       "card": {"shot": "workbench", "shot_version": "3.0.0", "host": "Windows app · data-workbench"},
       "links": [
@@ -37,9 +37,9 @@
       "version": "1.1.0",
       "featured": {"order": 2, "label": "Magnificent Seven Dashboard, live ↗", "url": "{live}"},
       "pitch": "A risk and return dashboard comparing the Magnificent Seven with an S&P 500 ETF. The scheduled refresh validates prices against the trading calendar and keeps the last good data when checks block publication. The public status page shows what happened on each run.",
-      "proof": "A daily watchdog raises an issue if the data falls two trading days behind. A parity test checks that Python and browser metrics agree to within 1e-9.",
-      "tags": ["Python", "pandas", "GitHub Actions"],
-      "card": {"shot": "mag7", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/magnificent-seven-dashboard"},
+      "proof": "An AI-written daily note is published only after code checks every number and claim in it. Its eval set passes **30 of 30 notes and 133 of 133 claims**. A parity test checks that Python and browser metrics agree to within 1e-9.",
+      "tags": ["Python", "pandas", "GitHub Actions", "LLM evals"],
+      "card": {"shot": "mag7", "shot_version": "1.1.0", "host": "zakjrademacher.github.io/magnificent-seven-dashboard"},
       "links": [
         [
           {"label": "Live ↗", "url": "{live}", "bold": true},
