@@ -48,47 +48,6 @@
         ]
       ],
       "checks": ["release", "links", "site"]
-    },
-    {
-      "repo": "perigee-asteroid-tracker",
-      "title": "Perigee",
-      "category": "web",
-      "section": "software",
-      "live": "https://perigee.zakjrademacher.workers.dev/",
-      "version": "1.5.0",
-      "featured": null,
-      "pitch": "A 3D explorer of the asteroids passing Earth and the satellites circling it, from NASA/JPL and CelesTrak data, with a Worker API and a predicted 30-day path for each asteroid.",
-      "proof": "**96 tests** run offline against saved JPL responses, and satellites are hidden rather than extrapolated once their orbit data is more than seven days old.",
-      "tags": ["JavaScript", "Three.js", "Cloudflare Workers"],
-      "card": {"shot": "perigee", "shot_version": "1.5.0", "host": "perigee.zakjrademacher.workers.dev"},
-      "links": [
-        [
-          {"label": "Live ↗", "url": "{live}", "bold": true},
-          {"label": "Code", "url": "{repo_url}"},
-          {"label": "Method", "url": "{repo_url}/blob/main/docs/METHODOLOGY.md"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
-    },
-    {
-      "repo": "string-lab",
-      "title": "String Lab",
-      "category": "web",
-      "section": "software",
-      "live": "https://string-lab.zakjrademacher.workers.dev/",
-      "version": "1.0.1",
-      "featured": null,
-      "pitch": "A guided 3D introduction to string theory for people with no physics background, with an advanced lab for exploring further.",
-      "proof": "Every picture comes from the real equations. **71 tests** check the physics, saved lab states and page performance.",
-      "tags": ["JavaScript", "Three.js", "Vite"],
-      "card": {"shot": "stringlab", "shot_version": "1.0.1", "host": "string-lab.zakjrademacher.workers.dev"},
-      "links": [
-        [
-          {"label": "Live ↗", "url": "{live}", "bold": true},
-          {"label": "Code", "url": "{repo_url}"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
     }
   ]
 }

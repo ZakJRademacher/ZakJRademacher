@@ -83,7 +83,7 @@ class LineEndings(unittest.TestCase):
         self.assertEqual(out.count("\r\n"), 1)
 
     def test_changed_manifest_updates_only_the_blocks(self):
-        data = mutated("perigee-asteroid-tracker", pitch="A new pitch.")
+        data = mutated("magnificent-seven-dashboard", pitch="A new pitch.")
         out = portfolio.render_readme(README_TEXT, data)
         self.assertIn("A new pitch.", out)
         head = README_TEXT.split("<!-- portfolio:begin featured -->")[0]
@@ -126,20 +126,20 @@ class Validation(unittest.TestCase):
 
     def test_rejections(self):
         cases = {
-            "team field": mutated("string-lab", team="web"),
-            "checks without release": mutated("string-lab", checks=["links", "site"]),
+            "team field": mutated("magnificent-seven-dashboard", team="web"),
+            "checks without release": mutated("magnificent-seven-dashboard", checks=["links", "site"]),
             "site check without live url": mutated("data-workbench", checks=["release", "links", "site"]),
-            "nested checks": mutated("string-lab", checks=[["release"]]),
-            "unknown placeholder": mutated("string-lab", pitch="See {nope}."),
+            "nested checks": mutated("magnificent-seven-dashboard", checks=[["release"]]),
+            "unknown placeholder": mutated("magnificent-seven-dashboard", pitch="See {nope}."),
             "live placeholder with no live url": mutated("data-workbench", pitch="Go to {live}."),
-            "version with leading v": mutated("string-lab", version="v1.0.1"),
-            "numeric label": mutated("string-lab", links=[[{"label": 5, "url": "{live}"}]]),
-            "non-boolean bold": mutated("string-lab", links=[[{"label": "Live", "url": "{live}", "bold": {"team": "web"}}]]),
-            "absolute screenshot name": mutated("string-lab", card={"shot": "/etc/hosts", "shot_version": "1.0.1", "host": "h"}),
-            "parent-folder screenshot name": mutated("string-lab", card={"shot": "../x", "shot_version": "1.0.1", "host": "h"}),
-            "repeated screenshot name": mutated("string-lab", card={"shot": "perigee", "shot_version": "1.5.0", "host": "h"}),
-            "featured order gap": mutated("string-lab", featured={"order": 5, "label": "x", "url": "{live}"}),
-            "http live url": mutated("string-lab", live="http://example.com/"),
+            "version with leading v": mutated("magnificent-seven-dashboard", version="v1.0.1"),
+            "numeric label": mutated("magnificent-seven-dashboard", links=[[{"label": 5, "url": "{live}"}]]),
+            "non-boolean bold": mutated("magnificent-seven-dashboard", links=[[{"label": "Live", "url": "{live}", "bold": {"team": "web"}}]]),
+            "absolute screenshot name": mutated("magnificent-seven-dashboard", card={"shot": "/etc/hosts", "shot_version": "1.0.1", "host": "h"}),
+            "parent-folder screenshot name": mutated("magnificent-seven-dashboard", card={"shot": "../x", "shot_version": "1.0.1", "host": "h"}),
+            "repeated screenshot name": mutated("magnificent-seven-dashboard", card={"shot": "workbench", "shot_version": "3.0.0", "host": "h"}),
+            "featured order gap": mutated("magnificent-seven-dashboard", featured={"order": 5, "label": "x", "url": "{live}"}),
+            "http live url": mutated("magnificent-seven-dashboard", live="http://example.com/"),
         }
         for name, data in cases.items():
             with self.subTest(name):
@@ -162,8 +162,8 @@ class Validation(unittest.TestCase):
 
 class Escaping(unittest.TestCase):
     def test_quotes_and_markup_in_card_text(self):
-        data = mutated("string-lab", title='Lab "one" <b>', pitch="Fish & chips <script>")
-        html = portfolio.card_html(next(p for p in data["projects"] if p["repo"] == "string-lab"), data["owner"])
+        data = mutated("magnificent-seven-dashboard", title='Lab "one" <b>', pitch="Fish & chips <script>")
+        html = portfolio.card_html(next(p for p in data["projects"] if p["repo"] == "magnificent-seven-dashboard"), data["owner"])
         self.assertIn("alt=\"Lab &quot;one&quot; &lt;b&gt; screenshot\"", html)
         self.assertIn("Fish &amp; chips &lt;script&gt;", html)
         self.assertNotIn("<script>", html)
