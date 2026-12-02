@@ -47,8 +47,7 @@ My day job is running operations at a grocery store, where reconciling the numbe
 
 **Check the data before trusting it.** Inputs are validated, joins are tested for double counting, and totals reconcile to the source.<br>
 **Make it repeatable.** Pipelines, tests and releases run on GitHub Actions, using checks shared across repositories in [Portfolio CI](https://github.com/ZakJRademacher/portfolio-ci).<br>
-**Say what it can't show.** Each project states its limits next to its results.<br>
-**Use AI, own the result.** I use AI coding assistants to help write and review code. I decide the design, read every change before it's committed, and rely on tests rather than trust.
+**Say what it can't show.** Each project states its limits next to its results.
 
 <br>
 
