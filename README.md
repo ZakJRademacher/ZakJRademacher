@@ -10,7 +10,7 @@ I build data tools, live web apps and automated pipelines. I check whether joins
 My day job is running operations at a grocery store, where reconciling the numbers is part of every shift. I build for the people who do that work. I'm also completing a B.S. in Computer Science at Southern New Hampshire University.
 
 <!-- portfolio:begin featured -->
-**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/)
+**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/)
 <!-- portfolio:end featured -->
 
 **Open to** software engineering and developer roles.
@@ -38,6 +38,17 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p>An AI-written daily note is published only after code checks every number and claim in it. Its eval set passes <b>30 of 30 notes and 133 of 133 claims</b>. A parity test checks that Python and browser metrics agree to within 1e-9.</p>
 <p><sub><code>Python</code> <code>pandas</code> <code>GitHub Actions</code> <code>LLM evals</code></sub></p>
 <p><a href="https://zakjrademacher.github.io/magnificent-seven-dashboard/"><b>Live ↗</b></a> · <a href="https://zakjrademacher.github.io/magnificent-seven-dashboard/status.html">Pipeline status</a> · <a href="https://github.com/ZakJRademacher/magnificent-seven-dashboard">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://zakjrademacher.github.io/agent-orchestrator/"><img src="assets/card-agent-orchestrator-1.0.0.webp" width="100%" alt="Agent Orchestrator screenshot"></a>
+<h3><a href="https://zakjrademacher.github.io/agent-orchestrator/">Agent Orchestrator</a></h3>
+<p>An agent built on LangGraph that plans with an LLM, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.</p>
+<p>The LLM planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass <b>22 of 22 cases, and 66 of 66 over three repeats</b>. An approval is tied to one exact call and can run it at most once.</p>
+<p><sub><code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>LLM tool use</code> <code>LLM evals</code></sub></p>
+<p><a href="https://zakjrademacher.github.io/agent-orchestrator/"><b>Live viewer ↗</b></a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/evals/README.md">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator">Code</a></p>
+<p><a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/docs/decisions.md">Design decisions</a></p>
 </td>
 </tr>
 </table>
