@@ -200,6 +200,29 @@ class AttributionAndBlocklist(unittest.TestCase):
                       "Co-authored-by: Zak <214904468+ZakJRademacher@users.noreply.github.com>")
         self.assertEqual(check_portfolio.history_problems(ok, self.OWNER), [])
 
+    # Built from pieces so this test file does not match the check's own scan.
+    AI, VENDOR = "Cl" + "aude", "Anth" + "ropic"
+
+    def test_naming_the_model_as_a_technology_is_allowed(self):
+        for text in (f"An agent that plans with {self.AI}, runs typed tools and stops for a person.",
+                     f"The {self.AI} planner and reflector pass 22 of 22 eval cases.",
+                     f"<code>{self.AI} API</code> <code>LangGraph</code>",
+                     f"Model calls go through the official {self.VENDOR.lower()} SDK."):
+            self.assertFalse(check_portfolio.file_attribution(text), text)
+
+    def test_credit_lines_in_files_are_flagged(self):
+        for text in (f"Fix\n\nCo-Authored-By: {self.AI} Opus <noreply@{self.VENDOR.lower()}.com>",
+                     f"🤖 Generated with [{self.AI} Code](https://{self.AI.lower()}.com/{self.AI.lower()}-code)",
+                     f"Generated with {self.AI} Code",
+                     f"Written by {self.AI}.",
+                     f"{self.AI}-Session: https://example.com/s/123",
+                     f"contact: noreply@{self.VENDOR.lower()}.com"):
+            self.assertTrue(check_portfolio.file_attribution(text), text)
+
+    def test_any_mention_in_a_commit_is_still_flagged(self):
+        bad = self.log(f"Put {self.AI} back on the card")
+        self.assertTrue(check_portfolio.history_problems(bad, self.OWNER))
+
     def test_list_shape(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "blocked.json"

@@ -10,9 +10,11 @@ Errors (exit code 1):
   - a listed repo is not public, is archived, or has no release
   - the generated README blocks are out of date (run: python tools/build_assets.py --readme)
   - a card image or its screenshot is missing
-  - a file in this repo (working tree or staged), or a commit on HEAD or a remote
-    branch, carries Claude or Anthropic attribution, or a co-author trailer that is
-    neither the owner nor a bot
+  - a file in this repo (working tree or staged) credits an AI assistant (a co-author
+    trailer, a "Generated with" footer, a vendor address); naming the model as a
+    technology is allowed
+  - a commit on HEAD or a remote branch mentions the AI assistant or its vendor at
+    all, or has a co-author trailer that is neither the owner nor a bot
   - a name from the private block list (blocked.json) appears in a text file, or in
     published history: commit messages, author fields, file names or any file version
   - a private list is unreadable or is not a JSON list of non-empty text
@@ -70,7 +72,29 @@ import portfolio
 ROOT = portfolio.ROOT
 SELF = Path(__file__).resolve().relative_to(ROOT).as_posix()
 # Built from pieces so this file does not match its own scan.
-ATTRIBUTION = re.compile("|".join(["cl" + "aude", "anth" + "ropic"]), re.I)
+AI, VENDOR = "cl" + "aude", "anth" + "ropic"
+# Commits: any mention at all, since a commit names its authors, never its technologies.
+ATTRIBUTION = re.compile(f"{AI}|{VENDOR}", re.I)
+
+
+def file_attribution(text: str) -> bool:
+    """True when a file credits the AI assistant, rather than naming it as a technology.
+
+    "An agent that plans with <AI>" is a fact about the project and is allowed.
+    A co-author trailer, a "Generated with ..." footer or a vendor e-mail address
+    is a credit and is not.
+    """
+    return bool(FILE_CREDIT.search(text))
+
+
+# A credit names the assistant as an author: a trailer, a byline or its sender address.
+# "Made with" is left out on purpose: it reads as a technology, not an author.
+FILE_CREDIT = re.compile("|".join([
+    rf"^\s*co-authored-by:.*({AI}|{VENDOR})",           # co-author trailer
+    rf"\b{AI}-session:",                                  # session trailer
+    rf"\b(generated|written|authored)\s+(with|by)\s+\[?{AI}",  # byline or footer
+    rf"@{VENDOR}\.com",                                   # its e-mail address
+]), re.I | re.M)
 CO_AUTHOR = re.compile(r"^\s*co-authored-by:\s*(.+)$", re.I | re.M)
 LOG_FORMAT = "%h%x1f%an%x1f%ae%x1f%cn%x1f%ce%x1f%B%x1e"
 
@@ -362,7 +386,7 @@ def main() -> int:
     # Attribution and the private lists, over repo files and published history.
     texts = repo_texts()
     for rel, text in texts.items():
-        if rel.split(" (staged)")[0] != SELF and ATTRIBUTION.search(text):
+        if rel.split(" (staged)")[0] != SELF and file_attribution(text):
             errors.append(f"{rel}: contains AI-assistant attribution")
     errors.extend(history_problems(git("log", "HEAD", "--remotes", f"--format={LOG_FORMAT}"), owner))
     e, w = scan_files(texts, exact, stems)

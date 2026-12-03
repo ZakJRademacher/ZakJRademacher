@@ -76,9 +76,13 @@ Chromium. Fonts load from Google Fonts.
 - The README blocks match what the manifest generates, and each block's begin and end
   comments appear exactly once, in order.
 - Each card image and screenshot exists.
-- No file in the repo (working tree or staged, any text extension), and no commit on
-  `HEAD` or a remote branch, carries AI-assistant attribution or a co-author
-  trailer for anyone but the owner or a bot. Remote branches are read as last fetched.
+- No file in the repo (working tree or staged, any text extension) credits an AI
+  assistant: a co-author trailer, a session trailer, a "Generated with" or "Written by"
+  line, or the vendor's e-mail address. Naming the model as a technology a project
+  uses is allowed.
+- No commit on `HEAD` or a remote branch mentions the AI assistant or its vendor at
+  all, or has a co-author trailer for anyone but the owner or a bot. Remote branches
+  are read as last fetched.
 - No name from the private block list (below) appears in a file or in published history.
 - Warnings: a stem from the private stem list, an About homepage that differs from
   `live`, a card screenshot older than the current release, and unused card images.
