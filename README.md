@@ -10,7 +10,7 @@ I build data tools, live web apps and automated pipelines. I check whether joins
 My day job is running operations at a grocery store, where reconciling the numbers is part of every shift. I build for the people who do that work. I'm also completing a B.S. in Computer Science at Southern New Hampshire University.
 
 <!-- portfolio:begin featured -->
-**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/)
+**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/) · [Glass Box neural network, live ↗](https://zakjrademacher.github.io/glass-box/)
 <!-- portfolio:end featured -->
 
 **Open to** software engineering and developer roles.
@@ -49,6 +49,15 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p><sub><code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>Claude API</code> <code>LLM evals</code></sub></p>
 <p><a href="https://zakjrademacher.github.io/agent-orchestrator/"><b>Live viewer ↗</b></a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/evals/README.md">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/docs/decisions.md">Design decisions</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://zakjrademacher.github.io/glass-box/"><img src="assets/card-glass-box-1.0.0.webp" width="100%" alt="Glass Box screenshot"></a>
+<h3><a href="https://zakjrademacher.github.io/glass-box/">Glass Box</a></h3>
+<p>A small PyTorch network (784 to 128 to 64 to 10) that reads handwritten digits, and a page where you draw one and watch every neuron in every layer light up as it decides. Trained with outlier exposure, it says "I'm not sure" when the drawing isn't a digit. The browser runs the network itself, and a parity test checks it against PyTorch to within 1e-5.</p>
+<p>It reads <b>97.5% of test digits</b> correctly and turns away <b>93.9% of held-out letters and 87.6% of new scribbles</b>. An early version learned to spot how images were prepared instead of what they showed, and rejected about 4 in 10 real drawings; the fix, and every result before and after it, are written up in the repo.</p>
+<p><sub><code>Python</code> <code>PyTorch</code> <code>TypeScript</code> <code>Canvas</code></sub></p>
+<p><a href="https://zakjrademacher.github.io/glass-box/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/glass-box#results">Results</a> · <a href="https://github.com/ZakJRademacher/glass-box">Code</a></p>
+<p><a href="https://github.com/ZakJRademacher/glass-box/blob/main/docs/decisions.md">Design decisions</a></p>
 </td>
 </tr>
 </table>

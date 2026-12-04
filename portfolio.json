@@ -72,6 +72,30 @@
         ]
       ],
       "checks": ["release", "links", "site"]
+    },
+    {
+      "repo": "glass-box",
+      "title": "Glass Box",
+      "category": "web",
+      "section": "software",
+      "live": "https://zakjrademacher.github.io/glass-box/",
+      "version": "1.0.0",
+      "featured": {"order": 4, "label": "Glass Box neural network, live ↗", "url": "{live}"},
+      "pitch": "A small PyTorch network (784 to 128 to 64 to 10) that reads handwritten digits, and a page where you draw one and watch every neuron in every layer light up as it decides. Trained with outlier exposure, it says \"I'm not sure\" when the drawing isn't a digit. The browser runs the network itself, and a parity test checks it against PyTorch to within 1e-5.",
+      "proof": "It reads **97.5% of test digits** correctly and turns away **93.9% of held-out letters and 87.6% of new scribbles**. An early version learned to spot how images were prepared instead of what they showed, and rejected about 4 in 10 real drawings; the fix, and every result before and after it, are written up in the repo.",
+      "tags": ["Python", "PyTorch", "TypeScript", "Canvas"],
+      "card": {"shot": "glass-box", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/glass-box"},
+      "links": [
+        [
+          {"label": "Live ↗", "url": "{live}", "bold": true},
+          {"label": "Results", "url": "{repo_url}#results"},
+          {"label": "Code", "url": "{repo_url}"}
+        ],
+        [
+          {"label": "Design decisions", "url": "{repo_url}/blob/main/docs/decisions.md"}
+        ]
+      ],
+      "checks": ["release", "links", "site"]
     }
   ]
 }
