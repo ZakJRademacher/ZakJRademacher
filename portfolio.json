@@ -55,12 +55,12 @@
       "category": "web",
       "section": "software",
       "live": "https://zakjrademacher.github.io/agent-orchestrator/",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "featured": {"order": 3, "label": "Agent Orchestrator run viewer, live ↗", "url": "{live}"},
       "pitch": "An agent built on LangGraph that plans with Claude, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.",
       "proof": "Claude's planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass **22 of 22 cases, and 66 of 66 over three repeats**. An approval is tied to one exact call and can run it at most once.",
       "tags": ["Python", "LangGraph", "Redis", "Claude API", "LLM evals"],
-      "card": {"shot": "agent-orchestrator", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/agent-orchestrator"},
+      "card": {"shot": "agent-orchestrator", "shot_version": "1.1.0", "host": "zakjrademacher.github.io/agent-orchestrator"},
       "links": [
         [
           {"label": "Live viewer ↗", "url": "{live}", "bold": true},

@@ -42,7 +42,7 @@ My day job is running operations at a grocery store, where reconciling the numbe
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/agent-orchestrator/"><img src="assets/card-agent-orchestrator-1.0.0.webp" width="100%" alt="Agent Orchestrator screenshot"></a>
+<a href="https://zakjrademacher.github.io/agent-orchestrator/"><img src="assets/card-agent-orchestrator-1.1.0.webp" width="100%" alt="Agent Orchestrator screenshot"></a>
 <h3><a href="https://zakjrademacher.github.io/agent-orchestrator/">Agent Orchestrator</a></h3>
 <p>An agent built on LangGraph that plans with Claude, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.</p>
 <p>Claude's planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass <b>22 of 22 cases, and 66 of 66 over three repeats</b>. An approval is tied to one exact call and can run it at most once.</p>
