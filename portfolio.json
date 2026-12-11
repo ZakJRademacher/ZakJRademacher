@@ -96,6 +96,31 @@
         ]
       ],
       "checks": ["release", "links", "site"]
+    },
+    {
+      "repo": "false-edges",
+      "title": "False Edges",
+      "category": "web",
+      "section": "software",
+      "live": "https://zakjrademacher.github.io/false-edges/",
+      "version": "1.0.0",
+      "featured": {"order": 5, "label": "False Edges case study, live ↗", "url": "{live}"},
+      "pitch": "I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Over six rounds I tested **17 trading rules**, each written down and committed before it ran and scored once, with the option-pricing models checked against real market prices first.",
+      "proof": "Across **11,182 simulated trades from 2001 to 2024**, no rule had a 95% range above zero, even with the bid-ask spread set to zero, so the bot stays unfunded. The data is pinned by checksum: a clean clone downloads all 880 files again and reproduces every published number exactly.",
+      "tags": ["Python", "Statistics", "Options pricing", "Backtesting"],
+      "card": {"shot": "false-edges", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/false-edges"},
+      "links": [
+        [
+          {"label": "Live case study ↗", "url": "{live}", "bold": true},
+          {"label": "Scorecard", "url": "{repo_url}/blob/main/results/scorecard.json"},
+          {"label": "Code", "url": "{repo_url}"}
+        ],
+        [
+          {"label": "Method", "url": "{repo_url}/blob/main/docs/METHOD.md"},
+          {"label": "Decision memo", "url": "{repo_url}/blob/main/docs/DECISION_MEMO.md"}
+        ]
+      ],
+      "checks": ["release", "links", "site"]
     }
   ]
 }

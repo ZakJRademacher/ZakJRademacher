@@ -10,7 +10,7 @@ I build data tools, live web apps and automated pipelines. I check whether joins
 My day job is running operations at a grocery store, where reconciling the numbers is part of every shift. I build for the people who do that work. I'm also completing a B.S. in Computer Science at Southern New Hampshire University.
 
 <!-- portfolio:begin featured -->
-**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/) · [Glass Box neural network, live ↗](https://zakjrademacher.github.io/glass-box/)
+**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/) · [Glass Box neural network, live ↗](https://zakjrademacher.github.io/glass-box/) · [False Edges case study, live ↗](https://zakjrademacher.github.io/false-edges/)
 <!-- portfolio:end featured -->
 
 **Open to** software engineering and developer roles.
@@ -58,6 +58,17 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p><sub><code>Python</code> <code>PyTorch</code> <code>TypeScript</code> <code>Canvas</code></sub></p>
 <p><a href="https://zakjrademacher.github.io/glass-box/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/glass-box#results">Results</a> · <a href="https://github.com/ZakJRademacher/glass-box">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/glass-box/blob/main/docs/decisions.md">Design decisions</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://zakjrademacher.github.io/false-edges/"><img src="assets/card-false-edges-1.0.0.webp" width="100%" alt="False Edges screenshot"></a>
+<h3><a href="https://zakjrademacher.github.io/false-edges/">False Edges</a></h3>
+<p>I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Over six rounds I tested <b>17 trading rules</b>, each written down and committed before it ran and scored once, with the option-pricing models checked against real market prices first.</p>
+<p>Across <b>11,182 simulated trades from 2001 to 2024</b>, no rule had a 95% range above zero, even with the bid-ask spread set to zero, so the bot stays unfunded. The data is pinned by checksum: a clean clone downloads all 880 files again and reproduces every published number exactly.</p>
+<p><sub><code>Python</code> <code>Statistics</code> <code>Options pricing</code> <code>Backtesting</code></sub></p>
+<p><a href="https://zakjrademacher.github.io/false-edges/"><b>Live case study ↗</b></a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/results/scorecard.json">Scorecard</a> · <a href="https://github.com/ZakJRademacher/false-edges">Code</a></p>
+<p><a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/DECISION_MEMO.md">Decision memo</a></p>
 </td>
 </tr>
 </table>
