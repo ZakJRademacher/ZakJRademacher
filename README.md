@@ -10,7 +10,7 @@ I build data tools, live web apps and automated pipelines. I check whether joins
 My day job is running operations at a grocery store, where reconciling the numbers is part of every shift. I build for the people who do that work. I'm also completing a B.S. in Computer Science at Southern New Hampshire University.
 
 <!-- portfolio:begin featured -->
-**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/) · [Glass Box neural network, live ↗](https://zakjrademacher.github.io/glass-box/) · [False Edges case study, live ↗](https://zakjrademacher.github.io/false-edges/)
+**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/) · [Glass Box neural network, live ↗](https://zakjrademacher.github.io/glass-box/) · [False Edges case study, live ↗](https://zakjrademacher.github.io/false-edges/) · [Workers Docs Q&A, live ↗](https://workers-docs-qa.zakjrademacher.workers.dev/)
 <!-- portfolio:end featured -->
 
 **Open to** software engineering and developer roles.
@@ -69,6 +69,15 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p><sub><code>Python</code> <code>Statistics</code> <code>Options pricing</code> <code>Backtesting</code></sub></p>
 <p><a href="https://zakjrademacher.github.io/false-edges/"><b>Live case study ↗</b></a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/results/scorecard.json">Scorecard</a> · <a href="https://github.com/ZakJRademacher/false-edges">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/DECISION_MEMO.md">Decision memo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://workers-docs-qa.zakjrademacher.workers.dev/"><img src="assets/card-workers-docs-qa-1.0.0.webp" width="100%" alt="Workers Docs Q&amp;A screenshot"></a>
+<h3><a href="https://workers-docs-qa.zakjrademacher.workers.dev/">Workers Docs Q&amp;A</a></h3>
+<p>Ask a question about Cloudflare Workers and get an answer with numbered links to the docs passages behind it. Keyword and vector search find the passages, and Claude Haiku writes the answer from them. Each question reserves its worst-case cost before any search runs, so a burst of visitors can't push the app past its $2 daily budget.</p>
+<p>On 30 test questions, each asked twice, <b>87% of answers were fully correct</b> (95% range 70 to 95%) and <b>98% of 235 cited claims</b> were backed by their quotes. A second model does the grading, and it matched my own grades on all 30 answers I checked by hand. The page lists the questions it still gets only partly right.</p>
+<p><sub><code>TypeScript</code> <code>Cloudflare Workers</code> <code>RAG</code> <code>Claude API</code> <code>LLM evals</code></sub></p>
+<p><a href="https://workers-docs-qa.zakjrademacher.workers.dev/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa#eval-results">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa">Code</a></p>
+<p><a href="https://github.com/ZakJRademacher/workers-docs-qa/blob/main/evals/results/PHASE3.md">What changed after failures</a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa#choices-and-trade-offs">Trade-offs</a></p>
 </td>
 </tr>
 </table>

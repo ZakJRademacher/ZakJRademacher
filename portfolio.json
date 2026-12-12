@@ -121,6 +121,31 @@
         ]
       ],
       "checks": ["release", "links", "site"]
+    },
+    {
+      "repo": "workers-docs-qa",
+      "title": "Workers Docs Q&A",
+      "category": "web",
+      "section": "software",
+      "live": "https://workers-docs-qa.zakjrademacher.workers.dev/",
+      "version": "1.0.0",
+      "featured": {"order": 6, "label": "Workers Docs Q&A, live ↗", "url": "{live}"},
+      "pitch": "Ask a question about Cloudflare Workers and get an answer with numbered links to the docs passages behind it. Keyword and vector search find the passages, and Claude Haiku writes the answer from them. Each question reserves its worst-case cost before any search runs, so a burst of visitors can't push the app past its $2 daily budget.",
+      "proof": "On 30 test questions, each asked twice, **87% of answers were fully correct** (95% range 70 to 95%) and **98% of 235 cited claims** were backed by their quotes. A second model does the grading, and it matched my own grades on all 30 answers I checked by hand. The page lists the questions it still gets only partly right.",
+      "tags": ["TypeScript", "Cloudflare Workers", "RAG", "Claude API", "LLM evals"],
+      "card": {"shot": "workers-docs-qa", "shot_version": "1.0.0", "host": "workers-docs-qa.zakjrademacher.workers.dev"},
+      "links": [
+        [
+          {"label": "Live ↗", "url": "{live}", "bold": true},
+          {"label": "Evals and scores", "url": "{repo_url}#eval-results"},
+          {"label": "Code", "url": "{repo_url}"}
+        ],
+        [
+          {"label": "What changed after failures", "url": "{repo_url}/blob/main/evals/results/PHASE3.md"},
+          {"label": "Trade-offs", "url": "{repo_url}#choices-and-trade-offs"}
+        ]
+      ],
+      "checks": ["release", "links", "site"]
     }
   ]
 }
