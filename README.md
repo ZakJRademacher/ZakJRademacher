@@ -10,7 +10,7 @@ I build data tools, live web apps and automated pipelines. I check whether joins
 My day job is running operations at a grocery store, where reconciling the numbers is part of every shift. I build for the people who do that work. I'm also completing a B.S. in Computer Science at Southern New Hampshire University.
 
 <!-- portfolio:begin featured -->
-**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [Magnificent Seven Dashboard, live ↗](https://zakjrademacher.github.io/magnificent-seven-dashboard/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/) · [Glass Box neural network, live ↗](https://zakjrademacher.github.io/glass-box/) · [False Edges case study, live ↗](https://zakjrademacher.github.io/false-edges/) · [Workers Docs Q&A, live ↗](https://workers-docs-qa.zakjrademacher.workers.dev/)
+**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [False Edges case study, live ↗](https://zakjrademacher.github.io/false-edges/) · [Workers Docs Q&A, live ↗](https://workers-docs-qa.zakjrademacher.workers.dev/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/)
 <!-- portfolio:end featured -->
 
 **Open to** software engineering and developer roles.
@@ -32,36 +32,6 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p><a href="https://github.com/ZakJRademacher/data-workbench">Code</a> · <a href="https://github.com/ZakJRademacher/data-workbench/blob/main/docs/TECHNICAL.md">Architecture</a> · <a href="https://github.com/ZakJRademacher/data-workbench/tree/main/realdata">Regression tests</a> · <a href="https://github.com/ZakJRademacher/data-workbench/blob/main/docs/RECONCILIATION_DESIGN.md#phase-1-status">Reconciliation evidence</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/magnificent-seven-dashboard/"><img src="assets/card-mag7-1.1.0.webp" width="100%" alt="Magnificent Seven Dashboard screenshot"></a>
-<h3><a href="https://zakjrademacher.github.io/magnificent-seven-dashboard/">Magnificent Seven Dashboard</a></h3>
-<p>A risk and return dashboard comparing the Magnificent Seven with an S&amp;P 500 ETF. The scheduled refresh validates prices against the trading calendar and keeps the last good data when checks block publication. The public status page shows what happened on each run.</p>
-<p>An AI-written daily note is published only after code checks every number and claim in it. Its eval set passes <b>30 of 30 notes and 133 of 133 claims</b>. A parity test checks that Python and browser metrics agree to within 1e-9.</p>
-<p><sub><code>Python</code> <code>pandas</code> <code>GitHub Actions</code> <code>LLM evals</code></sub></p>
-<p><a href="https://zakjrademacher.github.io/magnificent-seven-dashboard/"><b>Live ↗</b></a> · <a href="https://zakjrademacher.github.io/magnificent-seven-dashboard/status.html">Pipeline status</a> · <a href="https://github.com/ZakJRademacher/magnificent-seven-dashboard">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/agent-orchestrator/"><img src="assets/card-agent-orchestrator-1.1.0.webp" width="100%" alt="Agent Orchestrator screenshot"></a>
-<h3><a href="https://zakjrademacher.github.io/agent-orchestrator/">Agent Orchestrator</a></h3>
-<p>An agent built on LangGraph that plans with Claude, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.</p>
-<p>Claude's planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass <b>22 of 22 cases, and 66 of 66 over three repeats</b>. An approval is tied to one exact call and can run it at most once.</p>
-<p><sub><code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>Claude API</code> <code>LLM evals</code></sub></p>
-<p><a href="https://zakjrademacher.github.io/agent-orchestrator/"><b>Live viewer ↗</b></a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/evals/README.md">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator">Code</a></p>
-<p><a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/docs/decisions.md">Design decisions</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/glass-box/"><img src="assets/card-glass-box-1.0.0.webp" width="100%" alt="Glass Box screenshot"></a>
-<h3><a href="https://zakjrademacher.github.io/glass-box/">Glass Box</a></h3>
-<p>A small PyTorch network (784 to 128 to 64 to 10) that reads handwritten digits, and a page where you draw one and watch every neuron in every layer light up as it decides. Trained with outlier exposure, it says "I'm not sure" when the drawing isn't a digit. The browser runs the network itself, and a parity test checks it against PyTorch to within 1e-5.</p>
-<p>It reads <b>97.5% of test digits</b> correctly and turns away <b>93.9% of held-out letters and 87.6% of new scribbles</b>. An early version learned to spot how images were prepared instead of what they showed, and rejected about 4 in 10 real drawings; the fix, and every result before and after it, are written up in the repo.</p>
-<p><sub><code>Python</code> <code>PyTorch</code> <code>TypeScript</code> <code>Canvas</code></sub></p>
-<p><a href="https://zakjrademacher.github.io/glass-box/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/glass-box#results">Results</a> · <a href="https://github.com/ZakJRademacher/glass-box">Code</a></p>
-<p><a href="https://github.com/ZakJRademacher/glass-box/blob/main/docs/decisions.md">Design decisions</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://zakjrademacher.github.io/false-edges/"><img src="assets/card-false-edges-1.0.0.webp" width="100%" alt="False Edges screenshot"></a>
 <h3><a href="https://zakjrademacher.github.io/false-edges/">False Edges</a></h3>
 <p>I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Over six rounds I tested <b>17 trading rules</b>, each written down and committed before it ran and scored once, with the option-pricing models checked against real market prices first.</p>
@@ -70,6 +40,8 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p><a href="https://zakjrademacher.github.io/false-edges/"><b>Live case study ↗</b></a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/results/scorecard.json">Scorecard</a> · <a href="https://github.com/ZakJRademacher/false-edges">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/DECISION_MEMO.md">Decision memo</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://workers-docs-qa.zakjrademacher.workers.dev/"><img src="assets/card-workers-docs-qa-1.0.0.webp" width="100%" alt="Workers Docs Q&amp;A screenshot"></a>
 <h3><a href="https://workers-docs-qa.zakjrademacher.workers.dev/">Workers Docs Q&amp;A</a></h3>
@@ -79,6 +51,15 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p><a href="https://workers-docs-qa.zakjrademacher.workers.dev/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa#eval-results">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/workers-docs-qa/blob/main/evals/results/PHASE3.md">What changed after failures</a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa#choices-and-trade-offs">Trade-offs</a></p>
 </td>
+<td width="50%" valign="top">
+<a href="https://zakjrademacher.github.io/agent-orchestrator/"><img src="assets/card-agent-orchestrator-1.1.0.webp" width="100%" alt="Agent Orchestrator screenshot"></a>
+<h3><a href="https://zakjrademacher.github.io/agent-orchestrator/">Agent Orchestrator</a></h3>
+<p>An agent built on LangGraph that plans with Claude, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.</p>
+<p>Claude's planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass <b>22 of 22 cases, and 66 of 66 over three repeats</b>. An approval is tied to one exact call and can run it at most once.</p>
+<p><sub><code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>Claude API</code> <code>LLM evals</code></sub></p>
+<p><a href="https://zakjrademacher.github.io/agent-orchestrator/"><b>Live viewer ↗</b></a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/evals/README.md">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator">Code</a></p>
+<p><a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/docs/decisions.md">Design decisions</a></p>
+</td>
 </tr>
 </table>
 <!-- portfolio:end software -->
@@ -87,7 +68,8 @@ My day job is running operations at a grocery store, where reconciling the numbe
 
 **Check the data before trusting it.** Inputs are validated, joins are tested for double counting, and totals reconcile to the source.<br>
 **Make it repeatable.** Pipelines, tests and releases run on GitHub Actions, using checks shared across repositories in [Portfolio CI](https://github.com/ZakJRademacher/portfolio-ci).<br>
-**Say what it can't show.** Each project states its limits next to its results.
+**Say what it can't show.** Each project states its limits next to its results.<br>
+**Use AI, own the result.** I use AI coding assistants to help write and review code. I decide the design, read every change before it's committed, and rely on tests rather than trust.
 
 <br>
 

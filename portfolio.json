@@ -29,82 +29,13 @@
       "checks": ["release", "links"]
     },
     {
-      "repo": "magnificent-seven-dashboard",
-      "title": "Magnificent Seven Dashboard",
-      "category": "web",
-      "section": "software",
-      "live": "https://zakjrademacher.github.io/magnificent-seven-dashboard/",
-      "version": "1.1.0",
-      "featured": {"order": 2, "label": "Magnificent Seven Dashboard, live ↗", "url": "{live}"},
-      "pitch": "A risk and return dashboard comparing the Magnificent Seven with an S&P 500 ETF. The scheduled refresh validates prices against the trading calendar and keeps the last good data when checks block publication. The public status page shows what happened on each run.",
-      "proof": "An AI-written daily note is published only after code checks every number and claim in it. Its eval set passes **30 of 30 notes and 133 of 133 claims**. A parity test checks that Python and browser metrics agree to within 1e-9.",
-      "tags": ["Python", "pandas", "GitHub Actions", "LLM evals"],
-      "card": {"shot": "mag7", "shot_version": "1.1.0", "host": "zakjrademacher.github.io/magnificent-seven-dashboard"},
-      "links": [
-        [
-          {"label": "Live ↗", "url": "{live}", "bold": true},
-          {"label": "Pipeline status", "url": "{live}status.html"},
-          {"label": "Code", "url": "{repo_url}"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
-    },
-    {
-      "repo": "agent-orchestrator",
-      "title": "Agent Orchestrator",
-      "category": "web",
-      "section": "software",
-      "live": "https://zakjrademacher.github.io/agent-orchestrator/",
-      "version": "1.1.0",
-      "featured": {"order": 3, "label": "Agent Orchestrator run viewer, live ↗", "url": "{live}"},
-      "pitch": "An agent built on LangGraph that plans with Claude, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.",
-      "proof": "Claude's planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass **22 of 22 cases, and 66 of 66 over three repeats**. An approval is tied to one exact call and can run it at most once.",
-      "tags": ["Python", "LangGraph", "Redis", "Claude API", "LLM evals"],
-      "card": {"shot": "agent-orchestrator", "shot_version": "1.1.0", "host": "zakjrademacher.github.io/agent-orchestrator"},
-      "links": [
-        [
-          {"label": "Live viewer ↗", "url": "{live}", "bold": true},
-          {"label": "Evals and scores", "url": "{repo_url}/blob/main/evals/README.md"},
-          {"label": "Code", "url": "{repo_url}"}
-        ],
-        [
-          {"label": "Design decisions", "url": "{repo_url}/blob/main/docs/decisions.md"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
-    },
-    {
-      "repo": "glass-box",
-      "title": "Glass Box",
-      "category": "web",
-      "section": "software",
-      "live": "https://zakjrademacher.github.io/glass-box/",
-      "version": "1.0.0",
-      "featured": {"order": 4, "label": "Glass Box neural network, live ↗", "url": "{live}"},
-      "pitch": "A small PyTorch network (784 to 128 to 64 to 10) that reads handwritten digits, and a page where you draw one and watch every neuron in every layer light up as it decides. Trained with outlier exposure, it says \"I'm not sure\" when the drawing isn't a digit. The browser runs the network itself, and a parity test checks it against PyTorch to within 1e-5.",
-      "proof": "It reads **97.5% of test digits** correctly and turns away **93.9% of held-out letters and 87.6% of new scribbles**. An early version learned to spot how images were prepared instead of what they showed, and rejected about 4 in 10 real drawings; the fix, and every result before and after it, are written up in the repo.",
-      "tags": ["Python", "PyTorch", "TypeScript", "Canvas"],
-      "card": {"shot": "glass-box", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/glass-box"},
-      "links": [
-        [
-          {"label": "Live ↗", "url": "{live}", "bold": true},
-          {"label": "Results", "url": "{repo_url}#results"},
-          {"label": "Code", "url": "{repo_url}"}
-        ],
-        [
-          {"label": "Design decisions", "url": "{repo_url}/blob/main/docs/decisions.md"}
-        ]
-      ],
-      "checks": ["release", "links", "site"]
-    },
-    {
       "repo": "false-edges",
       "title": "False Edges",
       "category": "web",
       "section": "software",
       "live": "https://zakjrademacher.github.io/false-edges/",
       "version": "1.0.0",
-      "featured": {"order": 5, "label": "False Edges case study, live ↗", "url": "{live}"},
+      "featured": {"order": 2, "label": "False Edges case study, live ↗", "url": "{live}"},
       "pitch": "I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Over six rounds I tested **17 trading rules**, each written down and committed before it ran and scored once, with the option-pricing models checked against real market prices first.",
       "proof": "Across **11,182 simulated trades from 2001 to 2024**, no rule had a 95% range above zero, even with the bid-ask spread set to zero, so the bot stays unfunded. The data is pinned by checksum: a clean clone downloads all 880 files again and reproduces every published number exactly.",
       "tags": ["Python", "Statistics", "Options pricing", "Backtesting"],
@@ -129,7 +60,7 @@
       "section": "software",
       "live": "https://workers-docs-qa.zakjrademacher.workers.dev/",
       "version": "1.0.0",
-      "featured": {"order": 6, "label": "Workers Docs Q&A, live ↗", "url": "{live}"},
+      "featured": {"order": 3, "label": "Workers Docs Q&A, live ↗", "url": "{live}"},
       "pitch": "Ask a question about Cloudflare Workers and get an answer with numbered links to the docs passages behind it. Keyword and vector search find the passages, and Claude Haiku writes the answer from them. Each question reserves its worst-case cost before any search runs, so a burst of visitors can't push the app past its $2 daily budget.",
       "proof": "On 30 test questions, each asked twice, **87% of answers were fully correct** (95% range 70 to 95%) and **98% of 235 cited claims** were backed by their quotes. A second model does the grading, and it matched my own grades on all 30 answers I checked by hand. The page lists the questions it still gets only partly right.",
       "tags": ["TypeScript", "Cloudflare Workers", "RAG", "Claude API", "LLM evals"],
@@ -143,6 +74,30 @@
         [
           {"label": "What changed after failures", "url": "{repo_url}/blob/main/evals/results/PHASE3.md"},
           {"label": "Trade-offs", "url": "{repo_url}#choices-and-trade-offs"}
+        ]
+      ],
+      "checks": ["release", "links", "site"]
+    },
+    {
+      "repo": "agent-orchestrator",
+      "title": "Agent Orchestrator",
+      "category": "web",
+      "section": "software",
+      "live": "https://zakjrademacher.github.io/agent-orchestrator/",
+      "version": "1.1.0",
+      "featured": {"order": 4, "label": "Agent Orchestrator run viewer, live ↗", "url": "{live}"},
+      "pitch": "An agent built on LangGraph that plans with Claude, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.",
+      "proof": "Claude's planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass **22 of 22 cases, and 66 of 66 over three repeats**. An approval is tied to one exact call and can run it at most once.",
+      "tags": ["Python", "LangGraph", "Redis", "Claude API", "LLM evals"],
+      "card": {"shot": "agent-orchestrator", "shot_version": "1.1.0", "host": "zakjrademacher.github.io/agent-orchestrator"},
+      "links": [
+        [
+          {"label": "Live viewer ↗", "url": "{live}", "bold": true},
+          {"label": "Evals and scores", "url": "{repo_url}/blob/main/evals/README.md"},
+          {"label": "Code", "url": "{repo_url}"}
+        ],
+        [
+          {"label": "Design decisions", "url": "{repo_url}/blob/main/docs/decisions.md"}
         ]
       ],
       "checks": ["release", "links", "site"]
