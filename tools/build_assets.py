@@ -80,7 +80,7 @@ def banner_html(t: dict) -> str:
         for k, v in rows
     )
     stack = " <i>/</i> ".join(
-        ["Python", "FastAPI", "DuckDB", "JavaScript", "Three.js", "Cloudflare Workers"]
+        ["Python", "DuckDB", "TypeScript", "Cloudflare Workers", "LangGraph"]
     )
     return f"""<!doctype html><html><head>{FONTS}<style>{BASE_CSS}
 .b{{width:1280px;height:320px;border-radius:18px;background:{t['bg']};

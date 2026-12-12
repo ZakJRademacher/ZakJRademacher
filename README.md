@@ -5,7 +5,7 @@
 
 <br>
 
-I build data tools, live web apps and automated pipelines. I check whether joins preserve the totals, keep figures traceable to their source, and block a publish when the checks fail.
+I build data tools, web apps and AI features. I test whether joins preserve the totals, keep figures traceable to their source, and score AI answers with evals before I trust them.
 
 My day job is running operations at a grocery store, where reconciling the numbers is part of every shift. I build for the people who do that work. I'm also completing a B.S. in Computer Science at Southern New Hampshire University.
 
