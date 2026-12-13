@@ -10,8 +10,8 @@
       "live": null,
       "version": "3.0.0",
       "featured": {"order": 1, "label": "Download Data Workbench {version_short} for Windows", "url": "{repo_url}/releases/latest"},
-      "pitch": "A Windows app, with its own window and installer, that cleans and joins CSV and Excel exports, sends questionable rows to a review queue, and records output hashes. Version 3.0 adds screens for reconciling Stripe payouts against QuickBooks deposits and Shopify or WooCommerce orders against their payments. A separate reference implementation checks counts, totals, and joins against four public datasets.",
-      "proof": "The payout reconciliation made **zero incorrect automatic matches across 9,895 synthetic payouts**. QuickBooks exports are checked against Intuit's sample company; Stripe exports and a check against real bank records are still open.",
+      "pitch": "A Windows app that cleans and joins CSV and Excel exports and sends questionable rows to a review queue. Version 3.0 reconciles Stripe payouts against QuickBooks deposits.",
+      "proof": "**Zero incorrect automatic matches across 9,895 synthetic payouts.**",
       "tags": ["Python", "FastAPI", "DuckDB"],
       "card": {"shot": "workbench", "shot_version": "3.0.0", "host": "Windows app · data-workbench"},
       "links": [
@@ -36,8 +36,8 @@
       "live": "https://zakjrademacher.github.io/false-edges/",
       "version": "1.0.0",
       "featured": {"order": 2, "label": "False Edges case study, live ↗", "url": "{live}"},
-      "pitch": "I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Over six rounds I tested **17 trading rules**, each written down and committed before it ran and scored once, with the option-pricing models checked against real market prices first.",
-      "proof": "Across **11,182 simulated trades from 2001 to 2024**, no rule had a 95% range above zero, even with the bid-ask spread set to zero, so the bot stays unfunded. The data is pinned by checksum: a clean clone downloads all 880 files again and reproduces every published number exactly.",
+      "pitch": "I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Each of 17 trading rules was written down and committed before it ran, then scored once.",
+      "proof": "Across **11,182 simulated trades from 2001 to 2024**, no rule had a 95% range above zero, so the bot stays unfunded.",
       "tags": ["Python", "Statistics", "Options pricing", "Backtesting"],
       "card": {"shot": "false-edges", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/false-edges"},
       "links": [
@@ -61,8 +61,8 @@
       "live": "https://workers-docs-qa.zakjrademacher.workers.dev/",
       "version": "1.0.0",
       "featured": {"order": 3, "label": "Workers Docs Q&A, live ↗", "url": "{live}"},
-      "pitch": "Ask a question about Cloudflare Workers and get an answer with numbered links to the docs passages behind it. Keyword and vector search find the passages, and Claude Haiku writes the answer from them. Each question reserves its worst-case cost before any search runs, so a burst of visitors can't push the app past its $2 daily budget.",
-      "proof": "On 30 test questions, each asked twice, **87% of answers were fully correct** (95% range 70 to 95%) and **98% of 235 cited claims** were backed by their quotes. A second model does the grading, and it matched my own grades on all 30 answers I checked by hand. The page lists the questions it still gets only partly right.",
+      "pitch": "Ask a question about Cloudflare Workers and get an answer with numbered links to the docs passages behind it. Each question reserves its worst-case cost first, so a burst of visitors can't push the app past its $2 daily budget.",
+      "proof": "**87% of answers fully correct** on 30 test questions, each asked twice (95% range 70 to 95%).",
       "tags": ["TypeScript", "Cloudflare Workers", "RAG", "Claude API", "LLM evals"],
       "card": {"shot": "workers-docs-qa", "shot_version": "1.0.0", "host": "workers-docs-qa.zakjrademacher.workers.dev"},
       "links": [
@@ -86,8 +86,8 @@
       "live": "https://zakjrademacher.github.io/agent-orchestrator/",
       "version": "1.1.0",
       "featured": {"order": 4, "label": "Agent Orchestrator run viewer, live ↗", "url": "{live}"},
-      "pitch": "An agent built on LangGraph that plans with Claude, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.",
-      "proof": "Claude's planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass **22 of 22 cases, and 66 of 66 over three repeats**. An approval is tied to one exact call and can run it at most once.",
+      "pitch": "An agent built on LangGraph that plans with Claude, saves its state to Redis after every step, and stops for a person before anything risky. The live viewer replays recorded runs one step at a time, like a debugger.",
+      "proof": "Code-graded evals pass **22 of 22 cases, and 66 of 66 over three repeats**.",
       "tags": ["Python", "LangGraph", "Redis", "Claude API", "LLM evals"],
       "card": {"shot": "agent-orchestrator", "shot_version": "1.1.0", "host": "zakjrademacher.github.io/agent-orchestrator"},
       "links": [

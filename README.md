@@ -25,8 +25,8 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <td width="50%" valign="top">
 <a href="https://github.com/ZakJRademacher/data-workbench"><img src="assets/card-workbench-3.0.0.webp" width="100%" alt="Data Workbench screenshot"></a>
 <h3><a href="https://github.com/ZakJRademacher/data-workbench">Data Workbench</a></h3>
-<p>A Windows app, with its own window and installer, that cleans and joins CSV and Excel exports, sends questionable rows to a review queue, and records output hashes. Version 3.0 adds screens for reconciling Stripe payouts against QuickBooks deposits and Shopify or WooCommerce orders against their payments. A separate reference implementation checks counts, totals, and joins against four public datasets.</p>
-<p>The payout reconciliation made <b>zero incorrect automatic matches across 9,895 synthetic payouts</b>. QuickBooks exports are checked against Intuit's sample company; Stripe exports and a check against real bank records are still open.</p>
+<p>A Windows app that cleans and joins CSV and Excel exports and sends questionable rows to a review queue. Version 3.0 reconciles Stripe payouts against QuickBooks deposits.</p>
+<p><b>Zero incorrect automatic matches across 9,895 synthetic payouts.</b></p>
 <p><sub><code>Python</code> <code>FastAPI</code> <code>DuckDB</code></sub></p>
 <p><a href="https://github.com/ZakJRademacher/data-workbench/releases/latest"><b>Download for Windows</b></a> · <a href="https://github.com/ZakJRademacher/data-workbench#open-the-app">Setup and demo</a></p>
 <p><a href="https://github.com/ZakJRademacher/data-workbench">Code</a> · <a href="https://github.com/ZakJRademacher/data-workbench/blob/main/docs/TECHNICAL.md">Architecture</a> · <a href="https://github.com/ZakJRademacher/data-workbench/tree/main/realdata">Regression tests</a> · <a href="https://github.com/ZakJRademacher/data-workbench/blob/main/docs/RECONCILIATION_DESIGN.md#phase-1-status">Reconciliation evidence</a></p>
@@ -34,8 +34,8 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <td width="50%" valign="top">
 <a href="https://zakjrademacher.github.io/false-edges/"><img src="assets/card-false-edges-1.0.0.webp" width="100%" alt="False Edges screenshot"></a>
 <h3><a href="https://zakjrademacher.github.io/false-edges/">False Edges</a></h3>
-<p>I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Over six rounds I tested <b>17 trading rules</b>, each written down and committed before it ran and scored once, with the option-pricing models checked against real market prices first.</p>
-<p>Across <b>11,182 simulated trades from 2001 to 2024</b>, no rule had a 95% range above zero, even with the bid-ask spread set to zero, so the bot stays unfunded. The data is pinned by checksum: a clean clone downloads all 880 files again and reproduces every published number exactly.</p>
+<p>I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Each of 17 trading rules was written down and committed before it ran, then scored once.</p>
+<p>Across <b>11,182 simulated trades from 2001 to 2024</b>, no rule had a 95% range above zero, so the bot stays unfunded.</p>
 <p><sub><code>Python</code> <code>Statistics</code> <code>Options pricing</code> <code>Backtesting</code></sub></p>
 <p><a href="https://zakjrademacher.github.io/false-edges/"><b>Live case study ↗</b></a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/results/scorecard.json">Scorecard</a> · <a href="https://github.com/ZakJRademacher/false-edges">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/DECISION_MEMO.md">Decision memo</a></p>
@@ -45,8 +45,8 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <td width="50%" valign="top">
 <a href="https://workers-docs-qa.zakjrademacher.workers.dev/"><img src="assets/card-workers-docs-qa-1.0.0.webp" width="100%" alt="Workers Docs Q&amp;A screenshot"></a>
 <h3><a href="https://workers-docs-qa.zakjrademacher.workers.dev/">Workers Docs Q&amp;A</a></h3>
-<p>Ask a question about Cloudflare Workers and get an answer with numbered links to the docs passages behind it. Keyword and vector search find the passages, and Claude Haiku writes the answer from them. Each question reserves its worst-case cost before any search runs, so a burst of visitors can't push the app past its $2 daily budget.</p>
-<p>On 30 test questions, each asked twice, <b>87% of answers were fully correct</b> (95% range 70 to 95%) and <b>98% of 235 cited claims</b> were backed by their quotes. A second model does the grading, and it matched my own grades on all 30 answers I checked by hand. The page lists the questions it still gets only partly right.</p>
+<p>Ask a question about Cloudflare Workers and get an answer with numbered links to the docs passages behind it. Each question reserves its worst-case cost first, so a burst of visitors can't push the app past its $2 daily budget.</p>
+<p><b>87% of answers fully correct</b> on 30 test questions, each asked twice (95% range 70 to 95%).</p>
 <p><sub><code>TypeScript</code> <code>Cloudflare Workers</code> <code>RAG</code> <code>Claude API</code> <code>LLM evals</code></sub></p>
 <p><a href="https://workers-docs-qa.zakjrademacher.workers.dev/"><b>Live ↗</b></a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa#eval-results">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/workers-docs-qa/blob/main/evals/results/PHASE3.md">What changed after failures</a> · <a href="https://github.com/ZakJRademacher/workers-docs-qa#choices-and-trade-offs">Trade-offs</a></p>
@@ -54,8 +54,8 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <td width="50%" valign="top">
 <a href="https://zakjrademacher.github.io/agent-orchestrator/"><img src="assets/card-agent-orchestrator-1.1.0.webp" width="100%" alt="Agent Orchestrator screenshot"></a>
 <h3><a href="https://zakjrademacher.github.io/agent-orchestrator/">Agent Orchestrator</a></h3>
-<p>An agent built on LangGraph that plans with Claude, runs tools with typed inputs, saves its state to Redis after every step, and stops for a person before anything risky. Every step is logged, and the live viewer replays recorded runs one step at a time, like a debugger.</p>
-<p>Claude's planner and reflector are scored by code-graded evals, four of them prompt-injection checks. They pass <b>22 of 22 cases, and 66 of 66 over three repeats</b>. An approval is tied to one exact call and can run it at most once.</p>
+<p>An agent built on LangGraph that plans with Claude, saves its state to Redis after every step, and stops for a person before anything risky. The live viewer replays recorded runs one step at a time, like a debugger.</p>
+<p>Code-graded evals pass <b>22 of 22 cases, and 66 of 66 over three repeats</b>.</p>
 <p><sub><code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>Claude API</code> <code>LLM evals</code></sub></p>
 <p><a href="https://zakjrademacher.github.io/agent-orchestrator/"><b>Live viewer ↗</b></a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/evals/README.md">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/docs/decisions.md">Design decisions</a></p>
