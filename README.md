@@ -32,13 +32,12 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p><a href="https://github.com/ZakJRademacher/data-workbench">Code</a> · <a href="https://github.com/ZakJRademacher/data-workbench/blob/main/docs/TECHNICAL.md">Architecture</a> · <a href="https://github.com/ZakJRademacher/data-workbench/tree/main/realdata">Regression tests</a> · <a href="https://github.com/ZakJRademacher/data-workbench/blob/main/docs/RECONCILIATION_DESIGN.md#phase-1-status">Reconciliation evidence</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://zakjrademacher.github.io/false-edges/"><img src="assets/card-false-edges-1.0.0.webp" width="100%" alt="False Edges screenshot"></a>
+<a href="https://zakjrademacher.github.io/false-edges/"><img src="assets/card-false-edges-2.0.0.webp" width="100%" alt="False Edges screenshot"></a>
 <h3><a href="https://zakjrademacher.github.io/false-edges/">False Edges</a></h3>
-<p>I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Each of 17 trading rules was written down and committed before it ran, then scored once.</p>
-<p>Across <b>11,182 simulated trades from 2001 to 2024</b>, no rule had a 95% range above zero, so the bot stays unfunded.</p>
+<p>I built a bot to trade QQQ options, then tried to prove it worked before putting money in. That grew into 118 trading rules, each written down before it ran and judged at one bar that rises with every try.</p>
+<p><b>0 of 118 rules cleared the bar</b>: 10 were reliably worse and 99 can't be told from luck, so the bot stays unfunded.</p>
 <p><sub><code>Python</code> <code>Statistics</code> <code>Options pricing</code> <code>Backtesting</code></sub></p>
-<p><a href="https://zakjrademacher.github.io/false-edges/"><b>Live case study ↗</b></a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/results/scorecard.json">Scorecard</a> · <a href="https://github.com/ZakJRademacher/false-edges">Code</a></p>
-<p><a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/ZakJRademacher/false-edges/blob/main/docs/DECISION_MEMO.md">Decision memo</a></p>
+<p><a href="https://zakjrademacher.github.io/false-edges/"><b>Live case study ↗</b></a> · <a href="https://zakjrademacher.github.io/false-edges/paper.html">Paper</a> · <a href="https://zakjrademacher.github.io/false-edges/engineering.html">Engineering</a> · <a href="https://github.com/ZakJRademacher/false-edges">Code</a></p>
 </td>
 </tr>
 <tr>

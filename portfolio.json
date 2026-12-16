@@ -34,21 +34,18 @@
       "category": "web",
       "section": "software",
       "live": "https://zakjrademacher.github.io/false-edges/",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "featured": {"order": 2, "label": "False Edges case study, live ↗", "url": "{live}"},
-      "pitch": "I built a bot to trade QQQ options, then tried to prove it worked before putting money in. Each of 17 trading rules was written down and committed before it ran, then scored once.",
-      "proof": "Across **11,182 simulated trades from 2001 to 2024**, no rule had a 95% range above zero, so the bot stays unfunded.",
+      "pitch": "I built a bot to trade QQQ options, then tried to prove it worked before putting money in. That grew into 118 trading rules, each written down before it ran and judged at one bar that rises with every try.",
+      "proof": "**0 of 118 rules cleared the bar**: 10 were reliably worse and 99 can't be told from luck, so the bot stays unfunded.",
       "tags": ["Python", "Statistics", "Options pricing", "Backtesting"],
-      "card": {"shot": "false-edges", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/false-edges"},
+      "card": {"shot": "false-edges", "shot_version": "2.0.0", "host": "zakjrademacher.github.io/false-edges"},
       "links": [
         [
           {"label": "Live case study ↗", "url": "{live}", "bold": true},
-          {"label": "Scorecard", "url": "{repo_url}/blob/main/results/scorecard.json"},
+          {"label": "Paper", "url": "{live}paper.html"},
+          {"label": "Engineering", "url": "{live}engineering.html"},
           {"label": "Code", "url": "{repo_url}"}
-        ],
-        [
-          {"label": "Method", "url": "{repo_url}/blob/main/docs/METHOD.md"},
-          {"label": "Decision memo", "url": "{repo_url}/blob/main/docs/DECISION_MEMO.md"}
         ]
       ],
       "checks": ["release", "links", "site"]
