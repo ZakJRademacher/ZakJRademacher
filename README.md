@@ -13,7 +13,7 @@ My day job is running operations at a grocery store, where reconciling the numbe
 **Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [False Edges case study, live ↗](https://zakjrademacher.github.io/false-edges/) · [Workers Docs Q&A, live ↗](https://workers-docs-qa.zakjrademacher.workers.dev/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/)
 <!-- portfolio:end featured -->
 
-**Open to** remote junior software developer, data analyst and analytics engineer roles.
+**Open to** remote solutions engineer and AI engineer roles.
 
 <br>
 
