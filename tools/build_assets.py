@@ -114,7 +114,7 @@ p{{font-size:23px;color:{t['muted']};letter-spacing:-.01em}}
 </style></head><body>
 <div class="b"><div class="grid"></div><div class="glow"></div>
  <div class="l">
-  <div class="eyebrow mono">SOFTWARE DEVELOPER</div>
+  <div class="eyebrow mono">SOFTWARE ENGINEER</div>
   <h1>Zak Rademacher</h1>
   <p>I build data tools and web apps that check their own work.</p>
   <div class="stack mono">{stack}</div>
