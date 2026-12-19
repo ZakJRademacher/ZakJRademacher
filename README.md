@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Zak Rademacher, software engineer. I build data tools and web apps that check their own work." width="100%">
+  <img src="assets/banner-light.png" alt="Zak Rademacher, software engineer. I build data tools, web apps and AI features that check their own work." width="100%">
 </picture>
 
 <br>

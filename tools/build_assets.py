@@ -97,7 +97,7 @@ def banner_html(t: dict) -> str:
 .eyebrow:before{{content:'';width:28px;height:2px;border-radius:2px;background:{ACCENT}}}
 h1{{font-family:'Inter Display','Inter';font-weight:600;font-size:66px;letter-spacing:-.035em;
    color:{t['fg']};margin:18px 0 10px;line-height:1}}
-p{{font-size:23px;color:{t['muted']};letter-spacing:-.01em}}
+p{{font-size:21px;color:{t['muted']};letter-spacing:-.01em}}
 .stack{{margin-top:30px;font-size:16px;color:{t['faint']};letter-spacing:.02em}}
 .stack i{{font-style:normal;color:{t['border']};margin:0 4px}}
 .term{{position:relative;width:390px;background:{t['term']};border:1px solid {t['term_border']};
@@ -116,7 +116,7 @@ p{{font-size:23px;color:{t['muted']};letter-spacing:-.01em}}
  <div class="l">
   <div class="eyebrow mono">SOFTWARE ENGINEER</div>
   <h1>Zak Rademacher</h1>
-  <p>I build data tools and web apps that check their own work.</p>
+  <p>I build data tools, web apps and AI features that check their own work.</p>
   <div class="stack mono">{stack}</div>
  </div>
  <div class="term mono">
