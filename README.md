@@ -10,7 +10,7 @@ I build data tools, web apps and AI features. I test whether joins preserve the 
 My day job is running operations at a grocery store, where reconciling the numbers is part of every shift. I build for the people who do that work. I'm also completing a B.S. in Computer Science at Southern New Hampshire University.
 
 <!-- portfolio:begin featured -->
-**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [False Edges case study, live ↗](https://zakjrademacher.github.io/false-edges/) · [Workers Docs Q&A, live ↗](https://workers-docs-qa.zakjrademacher.workers.dev/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/)
+**Featured:** [Download Data Workbench 3.0 for Windows](https://github.com/ZakJRademacher/data-workbench/releases/latest) · [False Edges case study, live ↗](https://zakjrademacher.github.io/false-edges/) · [Workers Docs Q&A, live ↗](https://workers-docs-qa.zakjrademacher.workers.dev/) · [Agent Orchestrator run viewer, live ↗](https://zakjrademacher.github.io/agent-orchestrator/) · [Grid Weather timeline, live ↗](https://zakjrademacher.github.io/grid-weather/)
 <!-- portfolio:end featured -->
 
 **Open to** remote support, solutions and AI engineer roles.
@@ -58,6 +58,16 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <p><sub><code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>Claude API</code> <code>LLM evals</code></sub></p>
 <p><a href="https://zakjrademacher.github.io/agent-orchestrator/"><b>Live viewer ↗</b></a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/evals/README.md">Evals and scores</a> · <a href="https://github.com/ZakJRademacher/agent-orchestrator">Code</a></p>
 <p><a href="https://github.com/ZakJRademacher/agent-orchestrator/blob/main/docs/decisions.md">Design decisions</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://zakjrademacher.github.io/grid-weather/"><img src="assets/card-grid-weather-1.0.0.webp" width="100%" alt="Grid Weather screenshot"></a>
+<h3><a href="https://zakjrademacher.github.io/grid-weather/">Grid Weather</a></h3>
+<p>A year of hourly electricity demand from every grid operator in the lower 48 states, joined to NOAA temperatures. It gives two figures per operator: how much demand rises per degree of cold and per degree of heat.</p>
+<p><b>Weather beat the calendar for 52 of 52 operators</b> on held-back days, cutting the typical error by 48%.</p>
+<p><sub><code>Python</code> <code>Data pipeline</code> <code>Statistics</code> <code>EIA and NOAA data</code></sub></p>
+<p><a href="https://zakjrademacher.github.io/grid-weather/"><b>Live timeline ↗</b></a> · <a href="https://github.com/ZakJRademacher/grid-weather/blob/main/docs/RESULTS.md">Results</a> · <a href="https://github.com/ZakJRademacher/grid-weather/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/ZakJRademacher/grid-weather">Code</a></p>
 </td>
 </tr>
 </table>
