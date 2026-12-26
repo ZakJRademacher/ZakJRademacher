@@ -107,8 +107,8 @@
       "live": "https://zakjrademacher.github.io/grid-weather/",
       "version": "1.0.0",
       "featured": {"order": 5, "label": "Grid Weather timeline, live ↗", "url": "{live}"},
-      "pitch": "A year of hourly electricity demand from every grid operator in the lower 48 states, joined to NOAA temperatures. It gives two figures per operator: how much demand rises per degree of cold and per degree of heat.",
-      "proof": "**Weather beat the calendar for 52 of 52 operators** on held-back days, cutting the typical error by 48%.",
+      "pitch": "A year of hourly electricity demand from every grid operator in the lower 48 states, joined to NOAA temperatures. It measures how much each operator's demand rises per degree of cold and per degree of heat.",
+      "proof": "**Weather beat the calendar on held-back days for all 52 operators it could measure** (of 53), cutting the typical error by 48%.",
       "tags": ["Python", "Data pipeline", "Statistics", "EIA and NOAA data"],
       "card": {"shot": "grid-weather", "shot_version": "1.0.0", "host": "zakjrademacher.github.io/grid-weather"},
       "links": [

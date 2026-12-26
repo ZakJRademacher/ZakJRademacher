@@ -64,8 +64,8 @@ My day job is running operations at a grocery store, where reconciling the numbe
 <td width="50%" valign="top">
 <a href="https://zakjrademacher.github.io/grid-weather/"><img src="assets/card-grid-weather-1.0.0.webp" width="100%" alt="Grid Weather screenshot"></a>
 <h3><a href="https://zakjrademacher.github.io/grid-weather/">Grid Weather</a></h3>
-<p>A year of hourly electricity demand from every grid operator in the lower 48 states, joined to NOAA temperatures. It gives two figures per operator: how much demand rises per degree of cold and per degree of heat.</p>
-<p><b>Weather beat the calendar for 52 of 52 operators</b> on held-back days, cutting the typical error by 48%.</p>
+<p>A year of hourly electricity demand from every grid operator in the lower 48 states, joined to NOAA temperatures. It measures how much each operator's demand rises per degree of cold and per degree of heat.</p>
+<p><b>Weather beat the calendar on held-back days for all 52 operators it could measure</b> (of 53), cutting the typical error by 48%.</p>
 <p><sub><code>Python</code> <code>Data pipeline</code> <code>Statistics</code> <code>EIA and NOAA data</code></sub></p>
 <p><a href="https://zakjrademacher.github.io/grid-weather/"><b>Live timeline ↗</b></a> · <a href="https://github.com/ZakJRademacher/grid-weather/blob/main/docs/RESULTS.md">Results</a> · <a href="https://github.com/ZakJRademacher/grid-weather/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/ZakJRademacher/grid-weather">Code</a></p>
 </td>
